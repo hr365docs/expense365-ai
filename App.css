@@ -7480,3 +7480,305 @@ body {
     margin-bottom: 3vw;
   }
 }
+/* Prevent horizontal window scrolling across the app */
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* ========================================================
+   Christmas Offer Marquee Bar (Below Fixed Header)
+   ======================================================== */
+.apps365-christmas-bar {
+  width: 100%;
+  margin-top: 4.9vw;
+  background: linear-gradient(
+    90deg,
+    #123B28 0%,
+    #176B3A 50%,
+    #123B28 100%
+  );
+  border-bottom: 0.06vw solid #D8B45A;
+  overflow: hidden;
+  position: relative;
+  z-index: 8;
+  box-sizing: border-box;
+}
+
+.apps365-christmas-marquee {
+  width: 100%;
+  overflow: hidden;
+}
+
+.apps365-christmas-track {
+  display: flex;
+  width: max-content;
+  animation: apps365ChristmasScroll 28s linear infinite;
+  will-change: transform;
+}
+
+.apps365-christmas-group {
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+}
+
+.apps365-christmas-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.52vw;
+  padding: 0.3vw;
+  white-space: nowrap;
+  text-decoration: none !important;
+  color: #FFFFFF !important;
+  font-family: "Assistant", sans-serif;
+  font-size: 0.98vw;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.apps365-christmas-item .text {
+  text-decoration: none !important;
+  font-family: "Assistant", sans-serif;
+  font-size: 1.2vw;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #FFFFFF;
+}
+
+.apps365-christmas-item strong {
+  color: #FFD978;
+  font-weight: 700;
+}
+
+.apps365-christmas-icon {
+  font-size: 1.95vw;
+  line-height: 1;
+  padding-left: 2vw;
+}
+
+.apps365-christmas-item .apps365-christmas-cta {
+  background: linear-gradient(90deg, #D71920, #B5121B);
+  border-radius: 1.63vw;
+  padding: 0.26vw 0.91vw;
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 1vw;
+  transition: background 0.3s ease;
+  border: 0.065vw solid #FFFFFF;
+  font-family: "Assistant", sans-serif;
+  margin-left: 2vw;
+}
+
+.apps365-christmas-item:hover .apps365-christmas-cta {
+  background: #A30E18;
+}
+
+.apps365-christmas-bar:hover .apps365-christmas-track,
+.apps365-christmas-bar:focus-within .apps365-christmas-track {
+  animation-play-state: paused;
+}
+
+@keyframes apps365ChristmasScroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* ========================================================
+   Expense 365 Hero Slider (Christmas Sale Section + Hero)
+   ======================================================== */
+.expense-hero-slider-panel {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  margin-top: 0vw;
+  background-color: transparent;
+  box-sizing: border-box;
+  transition: height 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Clear fixed header when Christmas offer is hidden (India visitors) */
+.expense-hero-slider-panel.expense-hero-no-offer {
+  margin-top: 4.9vw !important;
+}
+
+.expense-hero-slider-track {
+  display: flex;
+  width: 200%;
+  align-items: flex-start;
+  transition: transform 0.65s cubic-bezier(0.4, 0, 0.2, 1);
+  will-change: transform;
+}
+
+.expense-hero-slide-item {
+  width: 50%;
+  max-width: 50%;
+  flex-shrink: 0;
+  box-sizing: border-box;
+}
+
+.expense-hero-banner-slide {
+  background: transparent;
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+}
+
+.expense-hero-banner-container {
+  width: 100%;
+  display: block;
+  padding: 0;
+  margin: 0;
+  line-height: 0;
+}
+
+.expense-hero-banner-link {
+  display: block;
+  width: 100%;
+  line-height: 0;
+  cursor: pointer;
+}
+
+.expense-hero-banner-container picture {
+  width: 100%;
+  display: block;
+  line-height: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.expense-hero-banner-image {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  border-radius: 0;
+  box-shadow: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Expense 365 Slide 2 Background */
+.expense-hero-slide-item .expense-hero-overlay {
+  width: 100%;
+  background-image: url("https://ik.imagekit.io/apps365/Lp-pages/Expense-hero-section.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.expense-hero-slide-content {
+  background: linear-gradient(to right top, #ffffffc9 -23%, black 36%, transparent 80%);
+  padding: 3vw 3vw 2vw 3vw;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Navigation Dots */
+.expense-hero-slider-dots {
+  position: absolute;
+  bottom: 0.8vw;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 0.6vw;
+  z-index: 15;
+}
+
+.expense-hero-dot {
+  width: 0.75vw;
+  height: 0.75vw;
+  border-radius: 0.4vw;
+  border: none;
+  background-color: rgba(255, 255, 255, 0.55);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 0;
+}
+
+.expense-hero-dot.active {
+  width: 2.2vw;
+  background-color: #0078d4;
+}
+
+/* Mobile Responsive */
+@media only screen and (max-width: 767px) {
+  .apps365-christmas-bar {
+    margin-top: 16vw;
+  }
+
+  .expense-hero-slider-panel {
+    margin-top: 0vw;
+  }
+
+  .expense-hero-slider-panel.expense-hero-no-offer {
+    margin-top: 16vw !important;
+  }
+
+  .expense-hero-slide-content {
+    background: linear-gradient(to bottom, #000000d4);
+    padding: 4vw 4vw 7vw 4vw;
+  }
+
+  .apps365-christmas-item {
+    font-size: 3.4vw;
+    gap: 2.6vw;
+    padding: 2.3vw 3.9vw;
+  }
+
+  .apps365-christmas-item .text {
+    font-size: 3.8vw;
+    font-family: "Assistant", sans-serif;
+  }
+
+  .apps365-christmas-icon {
+    font-size: 7vw;
+    padding-left: 1.3vw;
+  }
+
+  .apps365-christmas-item .apps365-christmas-cta {
+    font-size: 3.2vw;
+    padding: 1.3vw 3.1vw;
+    border-radius: 6vw;
+    border-width: 0.2vw;
+  }
+
+  .apps365-christmas-track {
+    animation-duration: 24s;
+  }
+
+  .expense-hero-slider-dots {
+    bottom: 1.8vw;
+    gap: 1.5vw;
+  }
+
+  .expense-hero-dot {
+    width: 2.2vw;
+    height: 2.2vw;
+    border-radius: 1.1vw;
+  }
+
+  .expense-hero-dot.active {
+    width: 6vw;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .apps365-christmas-track {
+    animation: none;
+  }
+
+  .apps365-christmas-marquee {
+    overflow-x: auto;
+  }
+}
