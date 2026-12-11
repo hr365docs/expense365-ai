@@ -282,7 +282,7 @@ function Expense365ai() {
     
     const tabs = [
         {
-            id: 6, title: 'AI-Powered Expense Capture', Heading: 'Capture, Categorize and Submit Expenses Faster with AI', content: (
+            id: 6, title: 'AI-Native Expense Capture', Heading: 'Capture, Categorize and Submit Expenses Faster with AI', content: (
                 <ul>
                     <li>
                         Upload receipts and let AI automatically extract important details like vendor, date, amount, tax, and expense type.  
@@ -454,7 +454,7 @@ function Expense365ai() {
 
     const Aisteps = [
         {
-            DownText : "Use AI-powered receipt scanning to capture important expense information such as vendor, date, amount, and category, reducing manual data entry."
+            DownText : "Use AI-native receipt scanning to capture important expense information such as vendor, date, amount, and category, reducing manual data entry."
         },
         {
             DownText : "Automatically categorize expenses based on available information to help maintain consistent expense records and reporting."
@@ -483,7 +483,7 @@ function Expense365ai() {
         setLightboxOpen(false);
     };
     const features = [
-        "AI-Powered expense tracking",
+        "AI-Native expense tracking",
         "Automatic receipt scanning",
         "Expense dashboards",
         // "Expense visibility",
@@ -504,7 +504,7 @@ function Expense365ai() {
 
     const solutions = [
         "Centralize all employee expenses in one SharePoint expense management system with complete visibility ",
-        "Capture receipts instantly with AI-powered receipt scanner",
+        "Capture receipts instantly with AI-native receipt scanner",
         "Track reimbursement status from submission to completion ",
         "Automate expense approvals with Microsoft 365 workflows",
         "Generate accurate expense reports with real-time visibility",
@@ -526,13 +526,13 @@ function Expense365ai() {
                                 <h1 className="hero-badge">SharePoint Expense Management Software</h1>
 
                                 <h2 className="hero-heading">
-                                AI-Powered Microsoft Expense Tracker Software Built for   
+                                AI-Native Microsoft Expense Tracker Software Built for   
                                     <span className="accent"> Smarter Expense Management</span>
                                 </h2>
 
                                 <p className="hero-desc">
                                     <strong> Stop managing business expenses across spreadsheets, emails, and disconnected tools. </strong>
-                                <span>Track, approve, and control every business expense directly inside Microsoft 365 and SharePoint with AI-powered automation. Expense 365 brings expense tracking, receipt management, approvals, and reporting into one secure Microsoft-native platform.</span>
+                                <span>Track, approve, and control every business expense directly inside Microsoft 365 and SharePoint with AI-native automation. Expense 365 brings expense tracking, receipt management, approvals, and reporting into one secure Microsoft-native platform.</span>
                                 </p>
 
                                 <div className="hero-cta">
@@ -633,7 +633,7 @@ function Expense365ai() {
                                 </h2>
 
                                 <p>
-                                    <strong>AI-Powered Expense Management Built for Microsoft 365 </strong>
+                                    <strong>AI-Native Expense Management Built for Microsoft 365 </strong>
                                 </p>
 
                                 <p>
@@ -715,7 +715,7 @@ function Expense365ai() {
                                 <h2 className='HR_heading'>Everything You Need to Automate Expense Tracking Inside Microsoft 365 </h2>
 
                                 <p>
-                                  Manage the complete expense lifecycle with AI-powered workflows built on Microsoft 365. From receipt capture to approvals and reporting, Expense Tracker 365 keeps expenses organized, visible, and compliant. 
+                                  Manage the complete expense lifecycle with AI-native workflows built on Microsoft 365. From receipt capture to approvals and reporting, Expense Tracker 365 keeps expenses organized, visible, and compliant. 
                                 </p>
                             </div>
 

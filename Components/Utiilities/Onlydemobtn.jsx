@@ -880,7 +880,7 @@ function DemoButtons(props) {
                   id="lpgetstartedbutton"
                   onClick={handleClickOpen}
                 >
-                  Get Started
+                  Request a Free Trial
                 </button>
               </div> */}
               <div className="HR_PrimaryButton" styles="padding-left:8vw;">
@@ -889,7 +889,7 @@ function DemoButtons(props) {
                   id="lpbookademobutton"
                   onClick={handleClickOpenBookaDemo}
                 >
-                  Book a Demo
+                  Book a Free Demo
                 </button>
               </div>
             </div>
@@ -899,7 +899,7 @@ function DemoButtons(props) {
         <>
           {/* <div className="stickyBookDemo">
             <div className="HR_PrimaryButton">
-              <button onClick={handleClickOpenBookaDemo}>Book a Demo</button>
+              <button onClick={handleClickOpenBookaDemo}>Book a Free Demo</button>
             </div>
           </div> */}
         </>
@@ -914,7 +914,7 @@ function DemoButtons(props) {
                   id="lpgetstartedbutton"
                   onClick={handleClickOpen}
                 >
-                  Get Started
+                  Request a Free Trial
                 </button>
               </div>
             </div>
@@ -923,7 +923,7 @@ function DemoButtons(props) {
       ) : (
         ""
       )}
-      {/* Get Started Dialog */}
+      {/* Request a Free Trial Dialog */}
       <div className="GetStartedModal" id="popupScreen">
         <Dialog
           open={openGetStarted}
@@ -1097,7 +1097,7 @@ function DemoButtons(props) {
         </Dialog>
       </div>
 
-      {/* Book a Demo Dialog */}
+      {/* Book a Free Demo Dialog */}
       <Dialog
         open={openBookaDemo}
         onClose={handleCloseBookaDemo}

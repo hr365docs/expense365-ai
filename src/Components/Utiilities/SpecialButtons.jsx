@@ -885,7 +885,7 @@ function SpecailButtons(props) {
       <div className="Hr_flex Mb_grid">
       </div>
 
-      {/* Get Started Dialog */}
+      {/* Request a Free Trial Dialog */}
       <Dialog open={openGetStarted} onClose={handleClose} maxWidth={"xl"}>
         <DialogContent>
           {isThankuPage ? (
@@ -1019,7 +1019,7 @@ function SpecailButtons(props) {
         </DialogContent>
       </Dialog>
 
-      {/* Book a Demo Dialog */}
+      {/* Book a Free Demo Dialog */}
       <Dialog
         open={openBookaDemo}
         onClose={handleCloseBookaDemo}

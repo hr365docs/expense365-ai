@@ -1314,7 +1314,7 @@ function DemoButtons(props) {
               <div className="HR_DemoButtonsSection">
                 <div className={props.isreverse ? "HR_DemoButtons resevsebtnStyles" : "HR_DemoButtons"}>
 
-                  {/* Get Started Button */}
+                  {/* Request a Free Trial Button */}
                   {props.LMS365 == "LMS365" ? (
                     ""
                   ) : (
@@ -1325,12 +1325,12 @@ function DemoButtons(props) {
                         id="lpgetstartedbutton"
                         onClick={handleClickOpen}
                       >
-                        {props.trailbtnText || "Get Started"}
+                        {props.trailbtnText || "Request a Free Trial"}
                       </button>
                     </div>
                   )}
 
-                  {/* Book a Demo Button - Hide for both LMS and CLM demo forms */}
+                  {/* Book a Free Demo Button - Hide for both LMS and CLM demo forms */}
                   {(props.LMS365demoForm || props.CLM365demoForm) ? (
                     ""
                   ) : (
@@ -1342,7 +1342,7 @@ function DemoButtons(props) {
                             id="lpbookademobutton"
                             onClick={handleClickOpenBookaDemo}
                           >
-                            {props.demobtnText || "Book a Demo"}
+                            {props.demobtnText || "Book a Free Demo"}
                           </button>
                         </div>
                       ) : (
@@ -1357,7 +1357,7 @@ function DemoButtons(props) {
             <></>
           )}
 
-          {/* Separate Get Started Button when props.getStarted is true */}
+          {/* Separate Request a Free Trial Button when props.getStarted is true */}
           {props.getStarted ? (
             <>
               <div className="HR_DemoButtonsSection">
@@ -1369,7 +1369,7 @@ function DemoButtons(props) {
                       id="lpgetstartedbutton"
                       onClick={handleClickOpen}
                     >
-                      {props.trailbtnText || "Get Started"}
+                      {props.trailbtnText || "Request a Free Trial"}
                     </button>
                   </div>
                 </div>
@@ -1472,7 +1472,7 @@ function DemoButtons(props) {
                 RenderDemoContent
               )
 
-                /* Default Get Started Form */
+                /* Default Request a Free Trial Form */
                 : (
                   <>
                     {isThankuPage ? (
@@ -1644,7 +1644,7 @@ function DemoButtons(props) {
       </div>
 
 
-      {/* Book a Demo Dialog */}
+      {/* Book a Free Demo Dialog */}
 
 
       {props?.CLM365demoForm ? (
@@ -1652,7 +1652,7 @@ function DemoButtons(props) {
       ) : props?.LMS365demoForm ? (
         RenderDemoContent
       ) : (
-        /* Regular Book a Demo Dialog */
+        /* Regular Book a Free Demo Dialog */
         openBookaDemo && (
           <Dialog
             open={openBookaDemo}

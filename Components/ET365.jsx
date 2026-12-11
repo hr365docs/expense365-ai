@@ -229,7 +229,7 @@ function ET365() {
         },
         {
             id: 3,
-            title: "AI-Powered Receipt & Bill Capture",
+            title: "AI-Native Receipt & Bill Capture",
             // Heading:
             //     "Enhance Operational Efficiency with SLAs in our Cloud-Based HR Ticketing System",
             content: (
@@ -668,7 +668,7 @@ function ET365() {
 
                                 <div class="et-feature-card">
                                     <img decoding="async" src="https://ik.imagekit.io/zn4au2jftpm5/Apps365/productPAGES/cpu_VznWkbJf4F.svg?updatedAt=1735815651661" title="" alt="" loading="lazy"></img>
-                                    <h3 class="et-feature-title">AI-Powered Receipt &amp; Bill Capture</h3>
+                                    <h3 class="et-feature-title">AI-Native Receipt &amp; Bill Capture</h3>
                                     <p class="et-feature-desc">
                                         Snap, scan, and automate approvals with intelligent tools that simplify paperwork.
                                     </p>

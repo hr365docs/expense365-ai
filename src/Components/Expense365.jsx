@@ -161,7 +161,7 @@ function Expense365() {
     //   mouseflow.initialize("d74e23c0-0490-4d54-925d-b4ea1ae7151a");
     //   }, []);
     React.useEffect(() => {
-        document.title = "AI-Powered SharePoint Helpdesk 365 – Ticketing System";
+        document.title = "AI-Native SharePoint Helpdesk 365 – Ticketing System";
         const metaDescription = document.querySelector("meta[name='description']");
         if (metaDescription) {
             metaDescription.setAttribute(
@@ -408,7 +408,7 @@ function Expense365() {
                                         color: "#333 !important",
                                     }}
                                 >
-                                    AI-Powered Expense Management Built Into Microsoft 365
+                                    AI-Native Expense Management Built Into Microsoft 365
                                     <br />
                                     <span className="subheadingHD365">Manage every expense on one easy to use platform </span>
 
@@ -447,7 +447,7 @@ function Expense365() {
                         <div style={{ paddingTop: "1vw" }}></div>
                         <OverviewExpense365
                             MainHeading="Simplified Enterprise Asset Management Software with AI Integration"
-                            MainDescription="Track and manage your assets effortlessly with our AI-powered SharePoint Asset Management system. With automated workflows and intelligent solutions, asset management is streamlined, letting you focus on growing your business."
+                            MainDescription="Track and manage your assets effortlessly with our AI-native SharePoint Asset Management system. With automated workflows and intelligent solutions, asset management is streamlined, letting you focus on growing your business."
                             MainImageAlt="ET365"
                         />
 
@@ -456,7 +456,7 @@ function Expense365() {
                                 style={{ margin: "0px", paddingBottom: "1.8vw", color: "#333" }}
                                 className="HR_heading  ETHR_heading LMS_FeatureHeading"
                             >
-                                AI-Powered Expense Management Features Built to Reduce Delays, Errors, and Manual Work
+                                AI-Native Expense Management Features Built to Reduce Delays, Errors, and Manual Work
                             </h2>
                             <p
                                 className="HR_textclr LMSHR_textclr" style={{ marginTop: "0.4vw" }}
@@ -559,9 +559,9 @@ function Expense365() {
                                     alt=""
                                     loading="lazy"
                                 ></img>
-                                <h3 class="et-feature-title">AI-Powered Receipt & Bill Capture</h3>
+                                <h3 class="et-feature-title">AI-Native Receipt & Bill Capture</h3>
                                 <p class="et-feature-desc">
-                                    Snap and capture receipts with AI-powered scanning that automatically extracts and organizes expense details with accuracy.
+                                    Snap and capture receipts with AI-native scanning that automatically extracts and organizes expense details with accuracy.
                                 </p>
                             </div>
                             <div class="et-feature-card">
@@ -669,7 +669,7 @@ function Expense365() {
                             <div style={{ display: "flex", alignItems: "center", justifyContent: "center", padding: "1vw 0vw" }}>
                                 <DemoButtons
                                     LMS365="LMS365"
-                                    demobtnText="Get Started with Expense 365 Now!"
+                                    demobtnText="Request a Free Trial with Expense 365 Now!"
                                 />
                             </div>
 

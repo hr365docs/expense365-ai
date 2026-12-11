@@ -71,14 +71,14 @@ export const hd1tab1 = [
     id: 2,
     title: "Features",
     Heading:
-      "AI-Powered Ticket Management Features",
+      "AI-Native Ticket Management Features",
     content: (
       <ul>
         <li>
           Seamlessly manage tickets inside Microsoft Teams for faster collaboration.
         </li>
         <li>
-          AI-powered automation routes issues to the right agent instantly for rapid, accurate resolution.
+          AI-native automation routes issues to the right agent instantly for rapid, accurate resolution.
         </li>
         <li>
           Streamline workflows: auto-assign, track, and close tickets effortlessly.
@@ -396,7 +396,7 @@ export const hd3tab1 = [
     id: 2,
     title: "Ticket Management",
     Heading:
-      "AI-Powered Ticket Management Features",
+      "AI-Native Ticket Management Features",
     content: (
       <ul>
         <li>
@@ -405,7 +405,7 @@ export const hd3tab1 = [
         </li>
         <li>
           {" "}
-          AI-powered automation routes issues to the right agent instantly for rapid, accurate resolution.
+          AI-native automation routes issues to the right agent instantly for rapid, accurate resolution.
         </li>
         <li>
           {" "}
@@ -961,7 +961,7 @@ export const hd5tab1 = [
     id: 2,
     title: "Ticket Management",
     Heading:
-      "AI-Powered Ticket Management Features",
+      "AI-Native Ticket Management Features",
     content: (
       <ul>
         <li>
@@ -970,7 +970,7 @@ export const hd5tab1 = [
         </li>
         <li>
           {" "}
-          AI-powered automation routes issues to the right agent instantly for rapid, accurate resolution.
+          AI-native automation routes issues to the right agent instantly for rapid, accurate resolution.
         </li>
         <li>
           {" "}
@@ -1333,7 +1333,7 @@ export const hd6tab1 = [
     id: 2,
     title: "Ticket Management",
     Heading:
-      "AI-Powered Ticket Management Features",
+      "AI-Native Ticket Management Features",
     content: (
       <ul>
         <li>
@@ -1625,7 +1625,7 @@ export const hd7tab1 = [
     id: 2,
     title: "Ticket Management",
     Heading:
-      "AI-Powered Ticket Management Features",
+      "AI-Native Ticket Management Features",
     content: (
       <ul>
         <li>
@@ -1634,7 +1634,7 @@ export const hd7tab1 = [
         </li>
         <li>
           {" "}
-          AI-powered automation routes issues to the right agent instantly for rapid, accurate resolution.
+          AI-native automation routes issues to the right agent instantly for rapid, accurate resolution.
         </li>
         <li>
           {" "}
@@ -1913,7 +1913,7 @@ export const hd8tab1 = [
     id: 2,
     title: "Ticket Management",
     Heading:
-      "AI-Powered Ticket Management Features",
+      "AI-Native Ticket Management Features",
     content: (
       <ul>
         <li>
@@ -1922,7 +1922,7 @@ export const hd8tab1 = [
         </li>
         <li>
           {" "}
-          AI-powered automation routes issues to the right agent instantly for rapid, accurate resolution.
+          AI-native automation routes issues to the right agent instantly for rapid, accurate resolution.
         </li>
         <li>
           {" "}
@@ -2199,14 +2199,14 @@ export const hd9tab1 = [
     id: 2,
     title: "Ticket Management",
     Heading:
-      "AI-Powered IT Ticket Management Features ",
+      "AI-Native IT Ticket Management Features ",
     content: (
       <ul>
         <li>
           Automate IT request workflows—smart routing, auto close and auto-resolve built-in.
         </li>
         <li>
-          AI-Powered automation leverages AI to route tickets automatically, track issues, and suggest resolutions.
+          AI-Native automation leverages AI to route tickets automatically, track issues, and suggest resolutions.
         </li>
         <li>
           Automatic escalations ensure critical tickets always get top priority and auto-close tickets on confirmation to avoid backlog.
@@ -2482,14 +2482,14 @@ export const hd10tab1 = [
     id: 2,
     title: "Ticket Management",
     Heading:
-      "AI-Powered IT Ticket Management Features ",
+      "AI-Native IT Ticket Management Features ",
     content: (
       <ul>
         <li>
           Automate IT request workflows—smart routing, auto close and auto-resolve built-in.
         </li>
         <li>
-          AI-Powered automation leverages AI to route tickets automatically, track issues, and suggest resolutions.
+          AI-Native automation leverages AI to route tickets automatically, track issues, and suggest resolutions.
         </li>
         <li>
           Automatic escalations ensure critical tickets always get top priority and auto-close tickets on confirmation to avoid backlog.
@@ -5237,7 +5237,7 @@ export const AM1Overview = {
   MainHeading:
     "Simplified Enterprise Asset Management Software with AI Integration",
   MainDescription:
-    "Track and manage your assets effortlessly with our AI-powered SharePoint Asset Management system. With automated workflows and intelligent solutions, asset management is streamlined, letting you focus on growing your business.",
+    "Track and manage your assets effortlessly with our AI-native SharePoint Asset Management system. With automated workflows and intelligent solutions, asset management is streamlined, letting you focus on growing your business.",
   MainImageAlt: "Assest Management 365",
   MainImageSrc:
     "https://ik.imagekit.io/zn4au2jftpm5/Apps365/Teams/image%20(8)_Do7TgjeZV9.png",

@@ -958,7 +958,7 @@ function OfferPopup(props) {
           style={{ cursor: "pointer" }}
         />
       </div> */}
-      {/* Book a Demo Dialog */}
+      {/* Book a Free Demo Dialog */}
       <Dialog
         open={openBookaDemo}
         onClose={handleCloseBookaDemo}

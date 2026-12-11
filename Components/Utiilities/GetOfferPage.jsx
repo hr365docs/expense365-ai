@@ -1034,7 +1034,7 @@ function GetOfferPage(props) {
 </div>
 
 
-            {/* Book a Demo Dialog */}
+            {/* Book a Free Demo Dialog */}
             <Dialog
                 open={openBookaDemo}
                 onClose={handleCloseBookaDemo}
