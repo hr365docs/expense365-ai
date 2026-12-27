@@ -5202,43 +5202,43 @@ body {
 }
 
 /* ========================================================
-   Christmas Offer Marquee Bar (Below Fixed Header)
+   Year End Sale Offer Marquee Bar (Below Fixed Header)
    ======================================================== */
-.apps365-christmas-bar {
+.apps365-yearendsale-bar {
   width: 100%;
   margin-top: 5.3vw;
   background: linear-gradient(
     90deg,
-    #123B28 0%,
-    #176B3A 50%,
-    #123B28 100%
+    #29144D 0%,
+    #5928A8 50%,
+    #29144D 100%
   );
-  border-bottom: 0.06vw solid #D8B45A;
+  border-bottom: 0.06vw solid #A78BFA;
   overflow: hidden;
   position: relative;
   z-index: 8;
   box-sizing: border-box;
 }
 
-.apps365-christmas-marquee {
+.apps365-yearendsale-marquee {
   width: 100%;
   overflow: hidden;
 }
 
-.apps365-christmas-track {
+.apps365-yearendsale-track {
   display: flex;
   width: max-content;
-  animation: apps365ChristmasScroll 28s linear infinite;
+  animation: apps365YearEndSaleScroll 28s linear infinite;
   will-change: transform;
 }
 
-.apps365-christmas-group {
+.apps365-yearendsale-group {
   display: flex;
   align-items: center;
   flex: 0 0 auto;
 }
 
-.apps365-christmas-item {
+.apps365-yearendsale-item {
   display: inline-flex;
   align-items: center;
   gap: 0.52vw;
@@ -5252,7 +5252,7 @@ body {
   line-height: 1.5;
 }
 
-.apps365-christmas-item .text {
+.apps365-yearendsale-item .text {
   text-decoration: none !important;
   font-family: "Assistant", sans-serif;
   font-size: 1.2vw;
@@ -5261,22 +5261,22 @@ body {
   color: #FFFFFF;
 }
 
-.apps365-christmas-item strong {
-  color: #FFD978;
+.apps365-yearendsale-item strong {
+  color: #E9D5FF;
   font-weight: 700;
 }
 
-.apps365-christmas-icon {
+.apps365-yearendsale-icon {
   font-size: 1.95vw;
   line-height: 1;
   padding-left: 2vw;
 }
 
-.apps365-christmas-item .apps365-christmas-cta {
-  background: linear-gradient(90deg, #D71920, #B5121B);
+.apps365-yearendsale-item .apps365-yearendsale-cta {
+  background: linear-gradient(90deg, #F0E5FF, #DCC5FF);
   border-radius: 1.63vw;
   padding: 0.26vw 0.91vw;
-  color: #FFFFFF;
+  color: #5928A8;
   font-weight: 700;
   font-size: 1vw;
   transition: background 0.3s ease;
@@ -5285,21 +5285,66 @@ body {
   margin-left: 2vw;
 }
 
-.apps365-christmas-item:hover .apps365-christmas-cta {
-  background: #A30E18;
+.apps365-yearendsale-item:hover .apps365-yearendsale-cta {
+  background: #FFFFFF;
 }
 
-.apps365-christmas-bar:hover .apps365-christmas-track,
-.apps365-christmas-bar:focus-within .apps365-christmas-track {
+.apps365-yearendsale-bar:hover .apps365-yearendsale-track,
+.apps365-yearendsale-bar:focus-within .apps365-yearendsale-track {
   animation-play-state: paused;
 }
 
-@keyframes apps365ChristmasScroll {
+@keyframes apps365YearEndSaleScroll {
   from {
     transform: translateX(0);
   }
   to {
     transform: translateX(-50%);
+  }
+}
+
+/* Mobile Responsive */
+@media only screen and (max-width: 767px) {
+  .apps365-yearendsale-bar {
+    margin-top: 16vw;
+  }
+
+  .apps365-yearendsale-item {
+    font-size: 3.4vw;
+    gap: 2.6vw;
+    padding: 2.3vw 3.9vw;
+  }
+
+  .apps365-yearendsale-item .text {
+    font-size: 3.8vw;
+    font-family: "Assistant", sans-serif;
+  }
+
+  .apps365-yearendsale-icon {
+    font-size: 7vw;
+    padding-left: 1.3vw;
+  }
+
+  .apps365-yearendsale-item .apps365-yearendsale-cta {
+    font-size: 3.2vw;
+    padding: 1.3vw 3.1vw;
+    border-radius: 6vw;
+    border-width: 0.2vw;
+  }
+
+  .apps365-yearendsale-track {
+    animation-duration: 24s;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .apps365-yearendsale-track {
+    animation: none;
+  }
+
+  .apps365-yearendsale-marquee {
+    overflow-x: auto;
   }
 }
 
